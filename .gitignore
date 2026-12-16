@@ -1,0 +1,8 @@
+prints/
+*-original.html
+*-original.css
+LEIA-ME.md
+# dados que só o gerador usa (scripts/gerar-produtos.js)
+produtos/dados-produtos.json
+produtos/linhas-extras.json
+produtos/ativos.txt

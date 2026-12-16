@@ -732,6 +732,14 @@
   $('#abrirOrcamento').addEventListener('click', abrirGaveta);
 
   /* ================= Início ================= */
+  // Vindo da página de um PN (?linha=AT&vias=4): já começa com linha e vias escolhidas
+  try {
+    var qs = new URLSearchParams(location.search);
+    if (C.linhas[qs.get('linha')]) {
+      st.linha = qs.get('linha');
+      if (C.linhas[st.linha].vias[Number(qs.get('vias'))]) st.vias = Number(qs.get('vias'));
+    }
+  } catch (e) { /* navegador antigo: segue sem pré-seleção */ }
   salvarOrcamento();
   render();
 })();

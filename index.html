@@ -1,206 +1,536 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#ffffff" />
-    <meta name="description" content="Box do Conector: conectores, terminais e componentes elétricos. Mais de 10 anos de experiência no ramo de conexões elétricas." />
-    <title>Box do Conector — Conectando qualidade à sua aplicação</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="config.js" defer></script>
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <header class="site-header">
-      <a class="brand" href="#inicio" aria-label="Box do Conector, início">
-        <span class="brand-mark" aria-hidden="true">BX</span>
-        <span class="brand-name">BOX <b>DO CONECTOR</b></span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
-        <a href="#produtos">Produtos</a>
-        <a class="nav-kit-link" href="monte-seu-kit.html">Monte seu Kit <span aria-hidden="true">↗</span></a>
-        <a href="#quem-somos">Quem somos</a>
-        <a href="#visao">Nossa visão</a>
-        <a class="nav-cta button-market external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer"><img class="market-icon" src="mercado-livre.avif" alt="" /><span>Mercado Livre</span><span aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Box do Conector | Conectores Amphenol AT, ATM e ATP</title>
+  <meta name="description" content="Conectores Amphenol AT, ATM e ATP, terminais, ferramentas e conjunto de reparo pré-montado para máquina agrícola e automotiva. Manda foto ou código no WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112.5,800;125,900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --laranja: #FF4504;
+      --laranja-escuro: #D93A00;
+      --preto: #111111;
+      --faixa: #1A1A1A;
+      --cinza: #EDEDED;
+      --cinza-texto: #555555;
+      --branco: #FFFFFF;
+      --raio: 16px;
+      --display: "Archivo", "Archivo Black", Impact, sans-serif;
+      --corpo: "Montserrat", system-ui, sans-serif;
+      --largura: 1180px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--corpo); color: var(--preto); background: var(--branco); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--largura), 100% - 40px); margin-inline: auto; }
 
-    <main id="conteudo">
-      <section class="hero swiss-grid" id="inicio" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="signal-dot"></span> BOX DO CONECTOR <span class="eyebrow-rule"></span> CONEXÕES ELÉTRICAS</p>
-          <h1 id="hero-title">A CONEXÃO<br />CERTA.<br />PARA CADA<br /><span>APLICAÇÃO.</span><br />SEM<br />COMPLICAÇÃO.</h1>
-          <div class="hero-bottom hero-bottom-stack">
-            <p>Conectores, terminais e componentes elétricos para quem precisa encontrar a peça certa para sua aplicação.</p>
-            <p class="experience-tag">+10 ANOS DE EXPERIÊNCIA NO RAMO</p>
-            <p class="position-tag">LOJA ESPECIALIZADA EM CONEXÕES ELÉTRICAS</p>
-            <div class="hero-actions">
-              <a class="button button-market external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer"><img class="market-icon" src="mercado-livre.avif" alt="" /><span>Comprar no Mercado Livre</span><span aria-hidden="true">↗</span></a>
-              <a class="button button-whatsapp external-link" data-destination="whatsapp" target="_blank" rel="noopener noreferrer"><img class="whatsapp-icon" src="whatsapp.webp" alt="" /><span>Falar pelo WhatsApp</span><span aria-hidden="true">↗</span></a>
+    /* Tipografia de título: larga, pesada, caixa alta */
+    .display { font-family: var(--display); font-weight: 900; font-stretch: 125%; text-transform: uppercase; line-height: .95; letter-spacing: -.01em; }
+    .laranja { color: var(--laranja); }
+
+    /* Botões */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 16px 26px; border-radius: 10px; font-weight: 800; font-size: 15px; text-transform: uppercase; letter-spacing: .02em; white-space: nowrap; transition: background .15s, transform .15s; }
+    .btn:active { transform: translateY(1px); }
+    .btn-laranja { background: var(--laranja); color: var(--branco); }
+    .btn-laranja:hover { background: var(--laranja-escuro); }
+    .btn-preto { background: var(--preto); color: var(--branco); }
+    .btn-preto:hover { background: #333; }
+    .btn-contorno { border: 2px solid var(--preto); color: var(--preto); padding: 14px 24px; }
+    .btn-contorno:hover { background: var(--preto); color: var(--branco); }
+    .btn svg { width: 20px; height: 20px; flex: none; }
+
+    /* Faixa inclinada com /// (assinatura do folheto) */
+    .faixa { position: relative; display: inline-flex; align-items: center; gap: 14px; padding: 10px 34px 10px 26px; background: var(--preto); color: var(--branco); clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%); font-family: var(--display); font-weight: 900; font-stretch: 125%; text-transform: uppercase; font-size: clamp(18px, 2.4vw, 26px); line-height: 1.1; }
+    .faixa.laranja-bg { background: var(--laranja); }
+    .barras { display: inline-block; width: 42px; height: 22px; flex: none; background: repeating-linear-gradient(-60deg, var(--laranja) 0 6px, transparent 6px 12px); }
+    .faixa.laranja-bg .barras, .barras.brancas { background: repeating-linear-gradient(-60deg, var(--branco) 0 6px, transparent 6px 12px); }
+    .titulo-secao { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .sub-secao { color: var(--cinza-texto); max-width: 620px; margin-bottom: 36px; font-size: 17px; }
+
+    /* Check laranja */
+    .checks { list-style: none; display: grid; gap: 12px; }
+    .checks li { display: flex; align-items: flex-start; gap: 12px; font-weight: 600; }
+    .checks li::before { content: ""; flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--laranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/16px no-repeat; margin-top: -1px; }
+
+    /* ---------- Topo ---------- */
+    .barra-contato { background: var(--faixa); color: #ddd; font-size: 13px; font-weight: 500; }
+    .barra-contato .wrap { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; }
+    .barra-contato strong { color: var(--branco); }
+    header { position: sticky; top: 0; z-index: 20; background: var(--branco); border-bottom: 1px solid #e2e2e2; }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 74px; }
+    .marca { display: flex; align-items: center; gap: 10px; }
+    .marca-bx { width: 42px; height: 42px; background: var(--preto); color: var(--branco); display: grid; place-items: center; font-family: var(--display); font-weight: 900; font-stretch: 125%; font-size: 17px; border-right: 5px solid var(--laranja); }
+    .marca-nome { font-family: var(--display); font-weight: 900; font-stretch: 125%; font-size: 17px; line-height: 1; text-transform: uppercase; }
+    .marca-nome small { display: block; font-family: var(--corpo); font-weight: 600; font-size: 10.5px; letter-spacing: .04em; color: var(--cinza-texto); margin-top: 4px; text-transform: none; }
+    nav.menu { display: flex; gap: 28px; font-weight: 700; font-size: 14px; }
+    nav.menu a:hover { color: var(--laranja); }
+    header .btn { padding: 12px 18px; font-size: 13px; }
+
+    /* ---------- Hero ---------- */
+    .hero { padding: 56px 0 72px; }
+    .hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; }
+    .hero h1 { font-size: clamp(40px, 5.6vw, 74px); margin: 22px 0 20px; }
+    .hero .lead { font-size: 18px; color: #333; max-width: 520px; margin-bottom: 26px; }
+    .hero .checks { margin-bottom: 32px; }
+    .hero-acoes { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-busca { display: flex; align-items: center; margin-top: 16px; max-width: 520px; border: 2px solid #d5d5d5; border-radius: 10px; overflow: hidden; background: var(--branco); }
+    .hero-busca:focus-within { border-color: var(--preto); }
+    .hero-busca svg { width: 20px; height: 20px; margin-left: 14px; flex: none; color: var(--cinza-texto); }
+    .hero-busca input { flex: 1; min-width: 0; border: 0; outline: 0; padding: 13px 10px; font: inherit; font-size: 15px; font-weight: 600; }
+    .hero-busca input::placeholder { font-weight: 500; color: #8a8a8a; }
+    .hero-busca button { align-self: stretch; border: 0; background: var(--preto); color: var(--branco); font: inherit; font-weight: 800; font-size: 13px; text-transform: uppercase; padding: 0 18px; cursor: pointer; }
+    .hero-busca button:hover { background: var(--laranja); }
+    .link-catalogo { display: block; text-align: center; font-size: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; margin-top: 4px; }
+    .link-catalogo:hover { color: var(--laranja); }
+    .hero-ml { margin-top: 18px; font-size: 14px; color: var(--cinza-texto); }
+    .hero-ml a { font-weight: 700; color: var(--preto); text-decoration: underline; text-underline-offset: 3px; }
+    .hero-foto { position: relative; background: var(--cinza); border-radius: var(--raio); padding: 40px 28px 28px; }
+    .hero-foto img { mix-blend-mode: multiply; width: 100%; height: auto; }
+    .etiqueta-pn { position: absolute; left: -14px; bottom: 30px; background: var(--preto); color: var(--branco); padding: 12px 18px; border-left: 6px solid var(--laranja); border-radius: 0 10px 10px 0; font-size: 13px; line-height: 1.35; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+    .etiqueta-pn b { display: block; font-family: var(--display); font-stretch: 125%; font-size: 18px; letter-spacing: .01em; }
+    .selo-pronto { position: absolute; top: -14px; right: 22px; background: var(--laranja); color: var(--branco); font-weight: 800; font-size: 13px; text-transform: uppercase; padding: 8px 14px; border-radius: 8px; }
+
+    /* ---------- Faixa escura de atendimento ---------- */
+    .chamada { background: var(--faixa); color: var(--branco); padding: 34px 0; }
+    .chamada .wrap { display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; }
+    .chamada p.display { font-size: clamp(22px, 3vw, 34px); }
+    .chamada p.apoio { color: #bbb; margin-top: 6px; }
+
+    /* ---------- Linhas ---------- */
+    section.bloco { padding: 84px 0; }
+    .linhas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card-linha { background: var(--cinza); border-radius: var(--raio); padding: 24px; display: flex; flex-direction: column; }
+    .card-linha .foto { height: 170px; display: grid; place-items: center; margin: -4px 0 10px; }
+    .card-linha .foto img { max-height: 170px; mix-blend-mode: multiply; }
+    .card-linha h3 { font-size: 44px; }
+    .card-linha .resumo { color: var(--cinza-texto); font-weight: 500; margin: 6px 0 18px; min-height: 48px; }
+    .specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px; }
+    .specs div { background: var(--branco); border-radius: 10px; padding: 10px 8px; text-align: center; }
+    .specs span { display: block; font-size: 11px; font-weight: 600; color: var(--cinza-texto); text-transform: uppercase; letter-spacing: .03em; }
+    .specs b { font-size: 16px; font-weight: 800; }
+    .vias { font-size: 14px; margin-bottom: 6px; }
+    .vias b { font-weight: 800; }
+    .pn-ex { font-size: 13px; color: var(--cinza-texto); margin-bottom: 22px; }
+    .pn-ex code { font-family: ui-monospace, Consolas, monospace; font-weight: 700; color: var(--preto); background: var(--branco); padding: 2px 6px; border-radius: 4px; }
+    .card-linha .acoes { margin-top: auto; display: grid; gap: 10px; }
+    .card-linha .btn { padding: 13px 16px; font-size: 13px; }
+    .nota-deutsch { margin-top: 22px; display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 15px; }
+    .nota-deutsch::before { content: ""; width: 6px; align-self: stretch; background: var(--laranja); border-radius: 3px; }
+
+    /* ---------- Conjunto de reparo ---------- */
+    .reparo { background: var(--cinza); }
+    .reparo .wrap { display: grid; grid-template-columns: .95fr 1.05fr; gap: 56px; align-items: center; }
+    .reparo h2 { font-size: clamp(34px, 4.4vw, 56px); margin: 18px 0 14px; }
+    .reparo .lead { font-size: 17px; color: #333; margin-bottom: 24px; max-width: 520px; }
+    .reparo .checks { grid-template-columns: 1fr 1fr; margin-bottom: 28px; }
+    .comprimentos { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 30px; font-weight: 600; font-size: 14px; }
+    .comprimentos span.tag { background: var(--branco); border: 2px solid var(--preto); border-radius: 8px; padding: 5px 12px; font-weight: 800; }
+    .passos { display: grid; gap: 14px; }
+    .passo { background: var(--branco); border-radius: var(--raio); padding: 22px; display: grid; grid-template-columns: 56px 1fr; gap: 18px; align-items: start; }
+    .num { width: 56px; height: 56px; background: var(--laranja); color: var(--branco); border-radius: 10px; display: grid; place-items: center; font-family: var(--display); font-weight: 900; font-stretch: 125%; font-size: 30px; }
+    .passo h3 { font-size: 22px; margin-bottom: 6px; }
+    .passo p { color: #444; font-size: 15px; }
+    .reparo-foto { background: var(--branco); border-radius: var(--raio); padding: 18px; margin-bottom: 14px; }
+    .atencao { display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: center; background: var(--branco); border-radius: var(--raio); padding: 16px 20px; font-size: 14px; color: #333; }
+    .atencao svg { width: 40px; height: 40px; }
+
+    /* ---------- Outras peças ---------- */
+    .pecas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card-peca { border: 2px solid var(--cinza); border-radius: var(--raio); padding: 18px; display: flex; flex-direction: column; transition: border-color .15s; }
+    .card-peca:hover { border-color: var(--laranja); }
+    .card-peca .foto { height: 130px; display: grid; place-items: center; margin-bottom: 12px; }
+    .card-peca .foto img { max-height: 130px; }
+    .card-peca h3 { font-size: 19px; margin-bottom: 6px; }
+    .card-peca p { color: var(--cinza-texto); font-size: 14px; margin-bottom: 12px; }
+    .card-peca .link { margin-top: auto; font-weight: 800; font-size: 13px; text-transform: uppercase; color: var(--laranja); }
+
+    /* ---------- Como pedir ---------- */
+    .como { background: var(--faixa); color: var(--branco); }
+    .como .sub-secao { color: #bbb; }
+    .como-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 40px; }
+    .como-item { background: #242424; border-radius: var(--raio); padding: 26px; }
+    .como-item .num { margin-bottom: 18px; }
+    .como-item h3 { font-size: 22px; margin-bottom: 8px; }
+    .como-item p { color: #c4c4c4; font-size: 15px; }
+    .como-acoes { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .como-acoes .alt { color: #bbb; font-size: 14px; }
+    .como-acoes .alt a { color: var(--branco); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* ---------- Quem somos ---------- */
+    .quem .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .quem h2 { font-size: clamp(32px, 4vw, 50px); margin: 18px 0 18px; }
+    .quem p { color: #333; font-size: 17px; margin-bottom: 14px; max-width: 540px; }
+    .anos { display: flex; align-items: center; gap: 16px; margin: 8px 0 22px; }
+    .anos b { font-family: var(--display); font-weight: 900; font-stretch: 125%; font-size: 56px; line-height: 1; color: var(--laranja); }
+    .anos span { font-weight: 700; font-size: 15px; line-height: 1.3; text-transform: uppercase; }
+    .quem .checks { margin-top: 24px; }
+    .visao { position: relative; overflow: hidden; background: var(--preto); color: var(--branco); border-radius: var(--raio); padding: 44px 40px 40px; }
+    .visao::before { content: ""; position: absolute; top: 0; right: 0; width: 120px; height: 64px; background: repeating-linear-gradient(-60deg, var(--laranja) 0 8px, transparent 8px 16px); opacity: .9; }
+    .visao-bx { position: absolute; right: -14px; bottom: -40px; font-family: var(--display); font-weight: 900; font-stretch: 125%; font-size: 210px; line-height: 1; color: #1d1d1d; pointer-events: none; }
+    .visao > *:not(.visao-bx) { position: relative; }
+    .visao h3 .nw, .manifesto span { white-space: nowrap; }
+    .visao h3 { font-family: var(--display); font-weight: 900; font-stretch: 125%; text-transform: uppercase; font-size: clamp(26px, 2.9vw, 36px); line-height: 1.02; margin: 22px 0 18px; }
+    .visao p { color: #cfcfcf; font-size: 16px; margin-bottom: 26px; max-width: 460px; }
+    .manifesto { border-top: 1px solid #333; padding-top: 22px; font-family: var(--display); font-weight: 900; font-stretch: 125%; text-transform: uppercase; font-size: 17px; line-height: 1.5; }
+    .manifesto em { font-style: normal; color: var(--laranja); }
+
+    /* ---------- Rodapé ---------- */
+    footer { background: var(--preto); color: #cfcfcf; padding: 56px 0 28px; font-size: 14px; }
+    .rodape-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 32px; margin-bottom: 40px; }
+    footer .marca-nome { color: var(--branco); }
+    footer .marca-bx { background: #2a2a2a; }
+    footer .marca-nome small { color: #aaa; }
+    footer h4 { color: var(--branco); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 14px; }
+    footer ul { list-style: none; display: grid; gap: 9px; }
+    footer a:hover { color: var(--laranja); }
+    .rodape-base { border-top: 1px solid #2c2c2c; padding-top: 22px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #999; }
+    .preencher { background: #FFE9DF; color: #B23000; padding: 0 5px; border-radius: 4px; font-weight: 700; }
+
+    /* WhatsApp flutuante (celular) */
+    .zap-flutuante { display: none; position: fixed; right: 16px; bottom: 16px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; background: #25D366; box-shadow: 0 6px 20px rgba(0,0,0,.25); place-items: center; }
+    .zap-flutuante svg { width: 32px; height: 32px; }
+
+    /* ---------- Responsivo ---------- */
+    @media (max-width: 980px) {
+      nav.menu { display: none; }
+      .hero .wrap, .reparo .wrap, .quem .wrap { grid-template-columns: 1fr; gap: 40px; }
+      .hero-foto { max-width: 560px; }
+      .linhas { grid-template-columns: 1fr; max-width: 560px; }
+      .pecas { grid-template-columns: 1fr 1fr; }
+      .como-grid { grid-template-columns: 1fr; }
+      .rodape-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .barra-contato .so-desktop { display: none; }
+      .barra-contato .wrap { justify-content: center; }
+      header .wrap { height: 64px; }
+      header .btn span { display: none; }
+      header .btn { padding: 11px 13px; }
+      .marca-nome small { display: none; }
+      .hero { padding: 34px 0 52px; }
+      .hero h1 { font-size: clamp(30px, 9.4vw, 44px); }
+      .hero .lead { font-size: 16px; }
+      .hero-acoes .btn { width: 100%; }
+      .etiqueta-pn { left: -8px; bottom: 16px; padding: 9px 13px; }
+      .etiqueta-pn b { font-size: 15px; }
+      .faixa { padding: 9px 24px 9px 18px; font-size: 16px; gap: 10px; white-space: nowrap; }
+      .barras { width: 30px; }
+      section.bloco { padding: 60px 0; }
+      .reparo .checks { grid-template-columns: 1fr; }
+      .pecas { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .card-peca { padding: 14px; }
+      .card-peca .foto, .card-peca .foto img { height: 90px; max-height: 90px; }
+      .card-peca h3 { font-size: 16px; }
+      .card-peca p { font-size: 13px; }
+      .visao { padding: 36px 24px 30px; }
+      .visao-bx { font-size: 150px; }
+      .manifesto { font-size: 15px; }
+      .anos b { font-size: 46px; }
+      .rodape-grid { grid-template-columns: 1fr; }
+      .chamada .btn { width: 100%; }
+      .como-acoes .btn { width: 100%; }
+      .zap-flutuante { display: grid; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ícone WhatsApp reutilizável -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.09c-.24.68-1.42 1.3-1.95 1.34-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.93-4.66-4.11-.13-.18-1.11-1.48-1.11-2.83 0-1.34.71-2 .96-2.27.24-.27.53-.34.71-.34l.51.01c.16.01.39-.06.6.46.24.57.81 1.97.88 2.11.07.14.12.31.02.49-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.89 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.6-.14.25.09 1.57.74 1.84.88.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></symbol>
+  </svg>
+
+  <div class="barra-contato">
+    <div class="wrap">
+      <span>Atendimento direto no WhatsApp: <strong>(48) 99142-9569</strong></span>
+      <span class="so-desktop">Conectores Amphenol AT · ATM · ATP e Deutsch</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="wrap">
+      <a href="#" class="marca" aria-label="Box do Conector, início">
+        <span class="marca-bx">BX</span>
+        <span class="marca-nome">Box do Conector<small>Conectando qualidade à sua aplicação</small></span>
+      </a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="produtos/index.html">Buscar peça</a>
+        <a href="#linhas">Linhas</a>
+        <a href="#reparo">Conjunto de reparo</a>
+        <a href="monte-seu-kit.html">Monte seu kit</a>
+        <a href="#quem-somos">Quem somos</a>
+      </nav>
+      <a class="btn btn-laranja" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20preciso%20de%20um%20conector." target="_blank" rel="noopener">
+        <svg><use href="#i-zap"/></svg><span>WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="faixa laranja-bg">Amphenol AT · ATM · ATP <i class="barras"></i></span>
+          <h1 class="display">Conector certo,<br>com o <span class="laranja">PN certo.</span></h1>
+          <p class="lead">Conectores, terminais e ferramentas para chicote de máquina agrícola e automotiva. Não sabe o código? Manda uma foto que a gente identifica.</p>
+          <ul class="checks">
+            <li>Identificação da peça por foto, código ou aplicação</li>
+            <li>Conjunto de reparo já crimpado, pronto pra emenda</li>
+            <li>Mais de 10 anos trabalhando com conexão elétrica</li>
+          </ul>
+          <div class="hero-acoes">
+            <a class="btn btn-laranja" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20vim%20pelo%20site.%20Vou%20mandar%20a%20foto%20da%20pe%C3%A7a%20que%20preciso." target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Mandar foto no WhatsApp</a>
+            <a class="btn btn-contorno" href="monte-seu-kit.html">Montar meu kit</a>
+          </div>
+          <form class="hero-busca" action="produtos/index.html" role="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input name="q" type="search" placeholder="Já sabe o código? Ex.: AT06-4S ou DT06-4S" aria-label="Buscar peça pelo código">
+            <button type="submit">Buscar</button>
+          </form>
+          <p class="hero-ml">Prefere comprar pelo Mercado Livre? <a href="https://lista.mercadolivre.com.br/_CustId_3509431602" target="_blank" rel="noopener">Veja nossa loja lá</a>.</p>
+        </div>
+        <div class="hero-foto">
+          <span class="selo-pronto">Pronto pra emenda</span>
+          <img src="assets/hero-at06-2s-at04-2p.webp" alt="Par de conectores Amphenol AT06-2S e AT04-2P, 2 vias, com fios vermelho e preto" width="575" height="580" />
+          <div class="etiqueta-pn"><b>AT06-2S + AT04-2P</b>Linha AT · 2 vias · com fios</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAMADA -->
+    <div class="chamada">
+      <div class="wrap">
+        <div>
+          <p class="display">Não achou a peça? <span class="laranja">Manda foto.</span></p>
+          <p class="apoio">Foto, código, nome ou onde vai usar. A gente confirma linha, vias e PN.</p>
+        </div>
+        <a class="btn btn-laranja" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20n%C3%A3o%20encontrei%20a%20pe%C3%A7a%20no%20site.%20Vou%20mandar%20uma%20foto." target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Chamar no WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- LINHAS -->
+    <section class="bloco" id="linhas">
+      <div class="wrap">
+        <div class="titulo-secao"><span class="faixa"><i class="barras"></i>Escolha pela linha</span></div>
+        <p class="sub-secao">Plug, receptáculo, trava e terminal de cada linha. Escolhe a linha e as vias, e o kit sai completo.</p>
+
+        <div class="linhas">
+          <article class="card-linha">
+            <div class="foto"><img src="assets/pn-AT06-4S.webp" alt="Conector Amphenol AT06-4S, 4 vias" loading="lazy" /></div>
+            <h3 class="display">AT</h3>
+            <p class="resumo">A linha padrão, a mais usada em máquina agrícola.</p>
+            <div class="specs">
+              <div><span>Bitola</span><b>16 AWG</b></div>
+              <div><span>Corrente</span><b>13 A</b></div>
+              <div><span>Cores</span><b>Cinza/Preto</b></div>
             </div>
+            <p class="vias"><b>Vias:</b> 2, 3, 4, 6, 8 e 12</p>
+            <p class="pn-ex">Ex.: <code>AT06-4S</code> plug · <code>AT04-4P</code> receptáculo</p>
+            <div class="acoes">
+              <a class="btn btn-preto" href="monte-seu-kit.html?linha=AT">Montar kit AT</a>
+              <a class="btn btn-contorno" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20preciso%20de%20conector%20da%20linha%20AT." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+              <a class="link-catalogo" href="produtos/index.html?linha=AT">Ver todos os PNs da linha AT</a>
+            </div>
+          </article>
+
+          <article class="card-linha">
+            <div class="foto"><img src="assets/pn-ATM06-4S.webp" alt="Conector Amphenol ATM06-4S, 4 vias" loading="lazy" /></div>
+            <h3 class="display">ATM</h3>
+            <p class="resumo">Compacta, para fio mais fino e sinal.</p>
+            <div class="specs">
+              <div><span>Bitola</span><b>20 AWG</b></div>
+              <div><span>Corrente</span><b>7,5 A</b></div>
+              <div><span>Cor</span><b>Cinza</b></div>
+            </div>
+            <p class="vias"><b>Vias:</b> 2, 3, 4, 6, 8 e 12</p>
+            <p class="pn-ex">Ex.: <code>ATM06-4S</code> plug · <code>ATM04-4P</code> receptáculo</p>
+            <div class="acoes">
+              <a class="btn btn-preto" href="monte-seu-kit.html?linha=ATM">Montar kit ATM</a>
+              <a class="btn btn-contorno" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20preciso%20de%20conector%20da%20linha%20ATM." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+              <a class="link-catalogo" href="produtos/index.html?linha=ATM">Ver todos os PNs da linha ATM</a>
+            </div>
+          </article>
+
+          <article class="card-linha">
+            <div class="foto"><img src="assets/pn-ATP06-2S.webp" alt="Conector Amphenol ATP06-2S, 2 vias" loading="lazy" /></div>
+            <h3 class="display">ATP</h3>
+            <p class="resumo">Linha de potência, para carga maior.</p>
+            <div class="specs">
+              <div><span>Bitola</span><b>12 AWG</b></div>
+              <div><span>Corrente</span><b>25 A</b></div>
+              <div><span>Cor</span><b>Cinza</b></div>
+            </div>
+            <p class="vias"><b>Vias:</b> 2 e 4</p>
+            <p class="pn-ex">Ex.: <code>ATP06-2S</code> plug · <code>ATP04-2P</code> receptáculo</p>
+            <div class="acoes">
+              <a class="btn btn-preto" href="monte-seu-kit.html?linha=ATP">Montar kit ATP</a>
+              <a class="btn btn-contorno" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20preciso%20de%20conector%20da%20linha%20ATP." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+              <a class="link-catalogo" href="produtos/index.html?linha=ATP">Ver todos os PNs da linha ATP</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="nota-deutsch">Compatível com Deutsch DT, DTM e DTP. Trabalhamos também com algumas peças Deutsch: pergunta no WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- CONJUNTO DE REPARO -->
+    <section class="bloco reparo" id="reparo">
+      <div class="wrap">
+        <div>
+          <span class="faixa laranja-bg">Conjunto de reparo <i class="barras"></i></span>
+          <h2 class="display">Você recebe pronto.<br><span class="laranja">É só fazer a emenda.</span></h2>
+          <p class="lead">Conector pré-montado pra reparo de chicote. Corta o conector danificado, emenda o conjunto e pronto.</p>
+          <ul class="checks">
+            <li>Terminal já crimpado</li>
+            <li>Trava instalada</li>
+            <li>Fios já posicionados</li>
+            <li>Pronto pra emenda</li>
+          </ul>
+          <div class="comprimentos">Comprimento do fio: <span class="tag">20 cm</span><span class="tag">40 cm</span><span class="tag">1 m</span></div>
+          <a class="btn btn-laranja" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20quero%20um%20conjunto%20de%20reparo.%20Linha%3A%20%20Vias%3A%20" target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Pedir conjunto de reparo</a>
+        </div>
+        <div class="passos">
+          <div class="passo">
+            <span class="num">1</span>
+            <div><h3 class="display">Conecte</h3><p>Una os fios do conjunto aos fios da aplicação, respeitando a posição de cada circuito.</p></div>
+          </div>
+          <div class="passo">
+            <span class="num">2</span>
+            <div><h3 class="display">Isole e teste</h3><p>Isole com termo-retrátil ou fita e teste o circuito antes de fechar a instalação.</p></div>
+          </div>
+          <div class="atencao">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#FF4504" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 2 20.5h20L12 3Z"/><path d="M12 10v5"/><circle cx="12" cy="17.8" r=".6" fill="#FF4504"/></svg>
+            <p><b>Atenção:</b> confira a posição dos fios e a compatibilidade do conector antes de instalar. A posição pode variar conforme a aplicação.</p>
           </div>
         </div>
-        <div class="hero-art" aria-label="Logo Box do Conector">
-          <div class="art-index">01 <span>/</span> BX</div>
-          <img src="logo-box-do-conector.png" alt="Logo Box do Conector em laranja e preto" />
-          <div class="art-caption"><span>CONECTANDO QUALIDADE</span><span>À SUA APLICAÇÃO</span></div>
-        </div>
-        <div class="hero-index" aria-hidden="true">01—08</div>
-      </section>
+      </div>
+    </section>
 
-      <section class="ticker" aria-label="Slogan da Box do Conector">
-        <span>PEÇA CERTA</span><i aria-hidden="true">✳</i><span>CONEXÕES ELÉTRICAS</span><i aria-hidden="true">✳</i><span>BOX DO CONECTOR</span>
-      </section>
+    <!-- OUTRAS PEÇAS -->
+    <section class="bloco" id="pecas">
+      <div class="wrap">
+        <div class="titulo-secao"><span class="faixa"><i class="barras"></i>Terminais e ferramentas</span></div>
+        <p class="sub-secao">Peça avulsa pra quem monta e repara chicote.</p>
+        <div class="pecas">
+          <a class="card-peca" href="produtos/index.html?tipo=terminal">
+            <div class="foto"><img src="assets/pn-AT62-201-16141.webp" alt="Terminal sólido AT62-201-16141" loading="lazy" /></div>
+            <h3 class="display">Terminais</h3>
+            <p>Sólido (usinado) e estampado, pino e soquete, tamanhos 12, 16 e 20.</p>
+            <span class="link">Ver peças →</span>
+          </a>
+          <a class="card-peca" href="produtos/index.html?tipo=plug,receptaculo,trava">
+            <div class="foto"><img src="assets/pn-AT06-12SA.webp" alt="Conector AT06-12SA de 12 vias" loading="lazy" /></div>
+            <h3 class="display">Carcaças e travas</h3>
+            <p>Plug, receptáculo, flangeado e trava avulsa pra reposição.</p>
+            <span class="link">Ver peças →</span>
+          </a>
+          <a class="card-peca" href="produtos/index.html?tipo=ferramenta">
+            <div class="foto"><img src="assets/pn-AT11-310-1605.webp" alt="Chave de extração AT11-310-1605" loading="lazy" /></div>
+            <h3 class="display">Chaves de extração</h3>
+            <p>Tamanho 12, 16 e 20, e a ATRT-100 que serve AT, ATM e ATP.</p>
+            <span class="link">Ver peças →</span>
+          </a>
+          <a class="card-peca" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20preciso%20de%20emenda%20ou%20pigtail." target="_blank" rel="noopener">
+            <div class="foto"><img src="assets/card-emendas.png" alt="Conectores com fios (pigtail)" loading="lazy" /></div>
+            <h3 class="display">Emendas e pigtails</h3>
+            <p>Conector com fio, emenda e acessórios pra instalação.</p>
+            <span class="link">Pedir →</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-      <section class="kit-feature" aria-labelledby="kit-feature-title">
-        <div class="kit-feature-copy">
-          <p class="section-number">CONFIGURADOR / MONTE SEU KIT</p>
-          <h2 id="kit-feature-title">SEU PROJETO.<br />SEU KIT.<br /><span>SUA CONEXÃO.</span></h2>
-          <p>Escolha a linha de conectores, a quantidade de vias e os terminais. O configurador organiza os componentes para você solicitar um orçamento.</p>
-          <a class="button button-kit" href="monte-seu-kit.html"><span>Montar meu kit agora</span><span aria-hidden="true">↗</span></a>
+    <!-- COMO PEDIR -->
+    <section class="bloco como" id="como-pedir">
+      <div class="wrap">
+        <div class="titulo-secao"><span class="faixa laranja-bg">Como pedir <i class="barras"></i></span></div>
+        <p class="sub-secao">Sem cadastro e sem formulário comprido.</p>
+        <div class="como-grid">
+          <div class="como-item"><span class="num">1</span><h3 class="display">Manda a peça</h3><p>Foto, código, nome ou onde vai usar. Pode ser foto do conector velho.</p></div>
+          <div class="como-item"><span class="num">2</span><h3 class="display">A gente confirma</h3><p>Linha, número de vias, PN e terminal certo. Se faltar uma marca, oferecemos outra compatível.</p></div>
+          <div class="como-item"><span class="num">3</span><h3 class="display">Fecha o pedido</h3><p>Direto com a gente pelo WhatsApp. Se preferir, também tem no Mercado Livre.</p></div>
         </div>
-        <div class="kit-feature-aside" aria-hidden="true">
-          <span class="kit-feature-index">BX / CONFIGURADOR</span>
-          <span class="kit-feature-mark">KIT<span>+</span></span>
-          <span class="kit-feature-caption">ESCOLHA. CONFIGURE. CONECTE.</span>
+        <div class="como-acoes">
+          <a class="btn btn-laranja" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Começar pelo WhatsApp</a>
+          <span class="alt">ou <a href="https://lista.mercadolivre.com.br/_CustId_3509431602" target="_blank" rel="noopener">compre pelo Mercado Livre</a></span>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="section solutions" id="produtos" aria-labelledby="products-title">
-        <div class="section-heading">
-          <p class="section-number">02 / PRODUTOS</p>
-          <h2 id="products-title">TUDO<br />COMEÇA<br />PELA<br /><span>CONEXÃO.</span></h2>
-          <p class="section-intro">Conectores, terminais e componentes para diferentes aplicações. Encontre a peça que precisa ou fale com a gente para encontrar a solução certa.</p>
+    <!-- QUEM SOMOS -->
+    <section class="bloco quem" id="quem-somos">
+      <div class="wrap">
+        <div>
+          <span class="faixa">Quem somos <i class="barras"></i></span>
+          <h2 class="display">Especialista em <span class="laranja">conexão elétrica.</span></h2>
+          <div class="anos"><b>+10</b><span>anos no mercado de<br>conexões elétricas</span></div>
+          <p>A Box do Conector nasceu pra juntar num lugar só conector, terminal, trava e ferramenta, com informação técnica clara pra você não errar a peça.</p>
+          <p>Atendemos eletricista de máquina agrícola, oficina, revenda, produtor rural e montadora de chicote.</p>
+          <ul class="checks">
+            <li>Peça identificada por linha, vias e PN</li>
+            <li>Atendimento direto com quem entende</li>
+            <li>Conjunto pronto pra emenda</li>
+          </ul>
         </div>
-        <div class="solution-grid">
-          <article class="solution-card card-connectors">
-            <span class="card-number">01</span><svg class="card-symbol symbol-connectors" viewBox="0 0 36 36" aria-hidden="true"><path d="M3.5 10h8l3 3v10l-3 3h-8z"/><circle cx="13" cy="14.5" r="1.15"/><circle cx="13" cy="18" r="1.15"/><circle cx="13" cy="21.5" r="1.15"/><path d="M32.5 10h-7l-2 2.5v11l2 2.5h7zM16.5 14.5h7M16.5 18h7M16.5 21.5h7"/></svg>
-            <h3>Conectores</h3><p>Conectores elétricos para diferentes aplicações, sistemas e necessidades.</p><a class="external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer">Encontrar no Mercado Livre <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="solution-card card-muted card-terminals">
-            <span class="card-number">02</span><svg class="card-symbol symbol-terminal" viewBox="0 0 36 36" aria-hidden="true"><circle cx="8" cy="18" r="5.2"/><circle cx="8" cy="18" r="2"/><path d="M13.2 15.2h5l2 2h10.3v5.6H20.2l-2 2h-5M25.5 17.2v5.6M29 17.2v5.6"/></svg>
-            <h3>Terminais</h3><p>Terminais para montagem, manutenção e reparo de conexões elétricas.</p><a class="external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer">Encontrar no Mercado Livre <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="solution-card card-splices">
-            <span class="card-number">03</span><svg class="card-symbol symbol-splice" viewBox="0 0 36 36" aria-hidden="true"><path d="M3 11h5l5 7-5 7H3M33 11h-5l-5 7 5 7h5"/><path d="M13 10h10v16H13zM3 18h10M23 18h10"/><path d="M15.5 13v10M20.5 13v10"/></svg>
-            <h3>Emendas elétricas</h3><p>Emendas, pigtails e soluções para conectar, reparar e adaptar instalações elétricas.</p><a class="external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer">Encontrar no Mercado Livre <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="solution-card card-muted card-tools">
-            <span class="card-number">04</span><svg class="card-symbol symbol-crimper" viewBox="0 0 36 36" aria-hidden="true"><path d="m7 4 8.5 10.5 2.5 4 2.5-4L29 4l3 2.5-6.5 12L21 21M29 32l-8.5-9.5-2.5-4-2.5 4L7 32l-3-2.5 6.5-12L15 15"/><circle cx="18" cy="18" r="3"/><path d="m5.5 6.5 5 4M30.5 6.5l-5 4M5.5 29.5l5-4M30.5 29.5l-5-4"/></svg>
-            <h3>Acessórios e ferramentas</h3><p>Acessórios, ferramentas e componentes para completar sua aplicação.</p><a class="external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer">Encontrar no Mercado Livre <span aria-hidden="true">↗</span></a>
-          </article>
+        <div class="visao" id="visao">
+          <span class="visao-bx" aria-hidden="true">BX</span>
+          <span class="faixa laranja-bg">Nossa visão <i class="barras"></i></span>
+          <h3>Ser o maior <span class="laranja"><span class="nw">e-commerce</span> de conexão elétrica</span> do Brasil.</h3>
+          <p>Mais produtos, mais informação técnica e atendimento de quem conhece a peça. Estamos só começando.</p>
+          <div class="manifesto"><span>Mais produtos.</span> <span>Mais conhecimento.</span> <span>Mais conexões.</span><br><em>Conectar o Brasil.</em></div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="process swiss-dots" id="quem-somos" aria-labelledby="about-title">
-        <div class="process-title">
-          <p class="section-number">03 / QUEM SOMOS</p>
-          <h2 id="about-title">NASCEMOS<br />PARA<br /><span>CONECTAR.</span></h2>
-          <div class="experience-number"><strong>+10</strong><span>ANOS DE EXPERIÊNCIA<br />NO MERCADO DE CONEXÕES ELÉTRICAS</span></div>
-        </div>
-        <div class="about-copy">
-          <p>Por trás da Box do Conector existe mais de uma década de experiência no mercado de conexões elétricas.</p>
-          <p>Conhecemos de perto os produtos, aplicações e necessidades de quem trabalha com conexões elétricas.</p>
-          <p>A Box do Conector nasceu com uma ideia simples: transformar essa experiência em uma operação especializada, tornando mais fácil encontrar a conexão certa para cada aplicação.</p>
-          <p>Trabalhamos para reunir conectores, terminais, emendas, acessórios e componentes em um só lugar, com informação clara, atendimento próximo e uma experiência de compra simples.</p>
-          <p>Mais do que vender peças, queremos tornar mais simples encontrar a conexão certa.</p>
-          <p class="about-emphasis">Nosso objetivo vai muito além.</p>
-        </div>
-      </section>
+  </main>
 
-      <section class="market section" id="mercado-livre" aria-labelledby="market-title">
-        <div class="market-copy">
-          <p class="section-number">04 / ONDE COMPRAR</p>
-          <h2 id="market-title">É NO MERCADO LIVRE<br />QUE A BOX <span>CONECTA VOCÊ.</span></h2>
-          <p>Hoje, nossa operação de vendas acontece pelo Mercado Livre.</p>
-          <p>É lá que você encontra nossos produtos, avaliações, condições de compra e toda a segurança da plataforma.</p>
-          <p>Escolhemos o Mercado Livre como nosso canal de vendas para oferecer uma experiência de compra prática, segura e acessível para todo o Brasil.</p>
-          <a class="button button-market external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer"><img class="market-icon" src="mercado-livre.avif" alt="" /><span>Visitar nossa loja no Mercado Livre</span><span aria-hidden="true">↗</span></a>
+  <footer>
+    <div class="wrap">
+      <div class="rodape-grid">
+        <div>
+          <a href="#" class="marca"><span class="marca-bx">BX</span><span class="marca-nome">Box do Conector<small>Conectando qualidade à sua aplicação</small></span></a>
         </div>
-        <div class="market-stamp"><img src="mercado-livre.avif" alt="Logo do Mercado Livre" /><span>NOSSA LOJA<br />NO MERCADO LIVRE</span></div>
-      </section>
-
-      <section class="process swiss-dots" id="processo" aria-labelledby="process-title">
-        <div class="process-title">
-          <p class="section-number">05 / COMO FUNCIONA</p>
-          <h2 id="process-title">DO<br />PRODUTO<br />À<br /><span>APLICAÇÃO.</span></h2>
+        <div>
+          <h4>Produtos</h4>
+          <ul>
+            <li><a href="produtos/index.html">Buscar peça</a></li>
+            <li><a href="#linhas">Linhas AT, ATM e ATP</a></li>
+            <li><a href="#reparo">Conjunto de reparo</a></li>
+            <li><a href="#pecas">Terminais e ferramentas</a></li>
+            <li><a href="monte-seu-kit.html">Monte seu kit</a></li>
+          </ul>
         </div>
-        <div class="steps-wrap">
-          <ol class="steps">
-            <li><span>01</span><div><h3>Encontre o que precisa</h3><p>Busque pelo código, nome, aplicação ou característica do produto.</p></div></li>
-            <li><span>02</span><div><h3>Escolha a melhor opção</h3><p>Confira as informações do produto e encontre a solução ideal para sua aplicação.</p></div></li>
-            <li><span>03</span><div><h3>Compre com segurança</h3><p>Compre pelo Mercado Livre ou fale diretamente com nossa equipe pelo WhatsApp.</p></div></li>
-          </ol>
-          <a class="text-link external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer"><img class="market-icon" src="mercado-livre.avif" alt="" />Visitar o Mercado Livre <span aria-hidden="true">↗</span></a>
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="https://wa.me/5548991429569" target="_blank" rel="noopener">WhatsApp (48) 99142-9569</a></li>
+            <li><a href="mailto:boxdoconector@gmail.com">boxdoconector@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/boxdoconector/" target="_blank" rel="noopener">Instagram @boxdoconector</a></li>
+          </ul>
         </div>
-      </section>
-
-      <section class="contact section" id="contato" aria-labelledby="contact-title">
-        <div class="contact-aside">
-          <p class="section-number">ATENDIMENTO / PRECISA DE AJUDA?</p>
-          <h2 id="contact-title">NÃO ENCONTROU<br />A <span>PEÇA CERTA?</span></h2>
-          <p>Sem problema. Mande uma foto, código, nome ou explique onde você precisa usar a peça.</p>
-          <p class="contact-extra">Nossa equipe te ajuda a encontrar.</p>
-          <div class="contact-stamp">BX<span>+</span></div>
+        <div>
+          <h4>Também vendemos no</h4>
+          <ul>
+            <li><a href="https://lista.mercadolivre.com.br/_CustId_3509431602" target="_blank" rel="noopener">Mercado Livre</a></li>
+          </ul>
         </div>
-        <div class="whatsapp-panel">
-          <span class="whatsapp-panel-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 7.5h4l1.4-2h6.2l1.4 2h4v11h-17z"/><circle cx="12" cy="13" r="3.5"/><path d="M18 10h.01"/></svg></span>
-          <p>Você não precisa saber o nome da peça.</p>
-          <p>Se tiver uma foto, código ou aplicação, a gente começa por aí.</p>
-          <a class="button button-whatsapp external-link" data-destination="whatsapp" target="_blank" rel="noopener noreferrer"><img class="whatsapp-icon" src="whatsapp.webp" alt="" /><span>Falar pelo WhatsApp</span><span aria-hidden="true">↗</span></a>
-          <span class="form-note">Atendimento direto com a Box do Conector.</span>
-        </div>
-      </section>
+      </div>
+      <div class="rodape-base">
+        <span>© 2026 Box do Conector</span>
+        <span>boxdoconector.com.br</span>
+      </div>
+    </div>
+  </footer>
 
-      <section class="statement" aria-label="Experiência e futuro da marca">
-        <p class="section-number">06 / EXPERIÊNCIA &amp; FUTURO</p>
-        <h2>MAIS DE 10 ANOS<br />DE <span>EXPERIÊNCIA.</span></h2>
-        <p class="statement-sub">UMA NOVA FORMA DE<br />ENCONTRAR CONEXÕES.</p>
-        <p class="statement-copy">Estamos transformando experiência de mercado em uma nova forma de comprar conexões elétricas.<br />Mais simples. Mais especializada. Mais conectada às necessidades de cada aplicação.</p>
-        <strong>ESTAMOS SÓ COMEÇANDO.</strong>
-      </section>
+  <a class="zap-flutuante" href="https://wa.me/5548991429569?text=Ol%C3%A1%2C%20vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg fill="#fff"><use href="#i-zap"/></svg></a>
 
-      <section class="vision section" id="visao" aria-labelledby="vision-title">
-        <div class="vision-label"><p class="section-number">07 / NOSSA VISÃO</p><span class="vision-symbol" aria-hidden="true">BX<br /><i>↗</i></span></div>
-        <div class="vision-copy">
-          <h2 id="vision-title">QUEREMOS SER A<br />MAIOR REFERÊNCIA<br />EM <em>E-COMMERCE</em><br />DE CONEXÕES<br />ELÉTRICAS DO<br /><span>BRASIL.</span></h2>
-          <p>Estamos construindo a Box do Conector para ser mais do que uma loja.</p>
-          <p>Queremos criar a maior referência brasileira em e-commerce especializado em conexões elétricas, reunindo produtos, informação e soluções para diferentes aplicações.</p>
-          <p>Nosso objetivo é construir o maior e-commerce especializado em conexões elétricas do Brasil.</p>
-          <p class="vision-close">Estamos só começando.</p>
-        </div>
-      </section>
-
-      <section class="manifesto swiss-grid" id="manifesto" aria-label="Manifesto da Box do Conector">
-        <p class="section-number">NOSSO PROPÓSITO / MANIFESTO</p>
-        <div class="manifesto-lines"><p>MAIS PRODUTOS.</p><p>MAIS CONHECIMENTO.</p><p>MAIS <span>CONEXÕES.</span></p><p>UM OBJETIVO.</p><p><span>CONECTAR O BRASIL.</span></p></div>
-      </section>
-
-      <section class="final-cta" aria-labelledby="final-title">
-        <div><p class="section-number">08 / FAÇA A CONEXÃO</p><h2 id="final-title">PRONTO PARA<br />FAZER A <span>CONEXÃO?</span></h2><p>Encontre nossos produtos no Mercado Livre ou fale com a Box do Conector pelo WhatsApp.</p></div>
-        <div class="final-actions">
-          <a class="button button-market external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer"><img class="market-icon" src="mercado-livre.avif" alt="" /><span>Comprar no Mercado Livre</span><span aria-hidden="true">↗</span></a>
-          <a class="button button-whatsapp external-link" data-destination="whatsapp" target="_blank" rel="noopener noreferrer"><img class="whatsapp-icon" src="whatsapp.webp" alt="" /><span>Falar no WhatsApp</span><span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">BX</span><span class="brand-name">BOX <b>DO CONECTOR</b></span></a>
-      <p>CONECTANDO QUALIDADE À SUA APLICAÇÃO.</p>
-      <nav class="footer-links" aria-label="Links do rodapé">
-        <a class="external-link" data-destination="mercadoLivre" target="_blank" rel="noopener noreferrer">Mercado Livre</a>
-        <a class="external-link" data-destination="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <a href="#quem-somos">Quem somos</a><a href="#manifesto">Nosso propósito</a><a href="#visao">Nossa visão</a>
-      </nav>
-      <span class="copyright">© 2026 BOX DO CONECTOR. TODOS OS DIREITOS RESERVADOS.</span>
-    </footer>
-  </body>
+</body>
 </html>
